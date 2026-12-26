@@ -47,8 +47,7 @@ function createServer() {
   });
 }
 
-// Start the server only when this file is run directly.
-// This also allows the test file to import createServer() without opening port 3000.
+
 if (require.main === module) {
   const server = createServer();
 
